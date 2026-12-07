@@ -93,9 +93,6 @@ RNG Vault does not use RNGdle's proprietary source code, backend, account system
 ## Disclaimer
 
 RNG Vault is a standalone simulator.
-
-It does not automate RNGdle, bypass its daily limits, interact with its backend, or modify the original game.
-
 All number rolling takes place locally in the browser.
 
 ## Version
