@@ -1,80 +1,64 @@
-# ✦ RNG Vault
+# RNG Vault
 
-RNG Vault is an original random-number simulator focused on collecting badges,
-earning EP, finding rare numbers, completing milestones and hunting for
-extremely unusual rolls.
+RNG Vault is a random-number simulator inspired by random-number games. It features number rolling, rarity tiers, EP progression, collectible badges, milestones, and discovery history.
 
-## 🌐 Website
+**Website:** https://occtoberr.github.io/justrng/
 
-The live website is hosted with GitHub Pages:
+## Project Status
 
-**https://occtoberr.github.io/justrng/**
+RNG Vault is no longer actively developed or maintained.
 
-## ✨ Features
+Account creation is currently broken and does not work. Cloud accounts and cross-device synchronization should therefore be considered unavailable.
+
+The project is still available to use in Guest Mode, with progress saved locally in the browser.
+
+## Features
 
 - Random numbers from 0 to 1,000,000
-- Custom minimum and maximum range
+- Custom minimum and maximum ranges
 - Rarity system
 - 100+ collectible badges
-- Extremely rare exact-number badges
-- Total EP
-- Total rolls
-- Best EP
-- Best number
-- Anomaly counter
-- Mythic counter
-- Clickable Anomaly history
-- Clickable Mythic history
-- Recent-roll history
-- Milestone progression
+- Rare exact-number badges
+- EP system and milestones
+- Total rolls and best EP tracking
+- Best number tracking
+- Anomaly and Mythic counters
+- Clickable Anomaly and Mythic history
+- Recent roll history
 - Auto Roll
 - Spacebar rolling
-- Mythic sound effect
+- Mythic sound effects and visual effects
 - Three-second Mythic pause
-- Local progress saving
-- Optional cloud accounts
-- Cross-device progress through Supabase
-- Responsive dark UI
-- No external game client required
+- Local browser saving
+- Responsive dark interface
 
-## 🎯 Collection
+## Collection System
 
-RNG Vault is designed around long-term collection.
+RNG Vault focuses on long-term progression and collecting.
 
-Some badges are common and can be found quickly.
+Badges range from common discoveries to extremely rare number-specific achievements. Completing the entire collection is intended to be a long-term challenge.
 
-Others are based on highly specific number patterns or exact numbers, making
-them dramatically harder to obtain.
+## Saving and Accounts
 
-The goal is for completing the entire collection to be a long-term project
-rather than something that happens immediately.
+Guest Mode uses browser localStorage to save progress locally.
 
-## ☁️ Accounts
+The project also includes an optional Supabase integration intended to provide:
 
-Guest Mode uses browser localStorage.
+- Email and password authentication
+- Cloud saves
+- Cross-device synchronization
 
-Optional accounts use:
+However, account creation is currently broken, so these online features are not functional.
 
-- Supabase Auth
-- Supabase PostgreSQL
-- Row Level Security
+## Security
 
-When cloud accounts are configured, progress can be loaded on another device
-by signing into the same account.
+The browser uses the Supabase project URL and public/publishable key.
 
-Passwords are handled by Supabase Auth and are never stored inside the
-RNG Vault save data.
+Supabase secret and service-role keys must never be exposed in client-side code.
 
-## 🔐 Security
+The database is configured to use Row Level Security (RLS).
 
-The browser only needs the Supabase project URL and public/publishable key.
-
-A Supabase secret/service-role key must NEVER be placed inside this project.
-
-The database uses Row Level Security so authenticated users can only access
-their own save.
-
-## 🤖 AI Disclosure
+## AI Disclosure
 
 This project was created and refined with assistance from AI.
 
@@ -84,141 +68,52 @@ AI assistance was used for:
 - CSS styling
 - JavaScript logic
 - Badge-system ideas
-- UI features
+- User interface features
 - Cloud-save integration
 - Debugging
 - Documentation
 
-The project was developed with OpenAI ChatGPT using the
-GPT-5.6 Luna model.
+The project was developed with assistance from OpenAI ChatGPT.
 
-The final project was reviewed and adjusted for use as a standalone
-GitHub Pages website.
-
-## 📚 Inspiration & Credits
+## Inspiration and Credits
 
 RNG Vault is an original project and is not affiliated with RNGdle.
 
-RNGdle was used as inspiration for the general idea of random-number rarity,
-badges and EP-style progression.
+RNGdle inspired the general concept of random-number rarity, badges, and EP-based progression.
 
 Sources consulted during development included:
 
-- RNGdle — official About page
-- CubityFirst/rngdle-ep-calculator — public reverse-engineering/reference
-  project used for research into RNGdle's publicly observable scoring concepts
-- Supabase official documentation — authentication, JavaScript client and
-  Row Level Security
+- RNGdle official About page
+- CubityFirst/rngdle-ep-calculator
+- Supabase official documentation
 - GitHub Pages official documentation
 
-RNG Vault does not use RNGdle's proprietary source code, backend, account
-system or daily-roll mechanism.
+RNG Vault does not use RNGdle's proprietary source code, backend, account system, or daily-roll mechanism.
 
-## ⚠️ Disclaimer
+## Disclaimer
 
 RNG Vault is a standalone simulator.
 
-It does not automate RNGdle, bypass RNGdle's daily limits, interact with
-RNGdle's backend, or modify RNGdle.
+It does not automate RNGdle, bypass its daily limits, interact with its backend, or modify the original game.
 
-All rolling in RNG Vault happens locally in the browser.
+All number rolling takes place locally in the browser.
 
-## 🧩 Version
+## Version
 
 **RNG Vault v3.0.0**
 
-## 🛠️ Technology
+## Technology
 
 - HTML
 - CSS
 - JavaScript
 - Browser localStorage
 - Web Audio API
-- Supabase (optional)
+- Supabase
 - GitHub Pages
 
-## 📄 License
+## License
 
 This project can be used and modified for personal projects.
 
-If you redistribute a modified version, keeping the original project
-attribution and AI disclosure is appreciated.# ✦ RNG Vault
-
-RNG Vault is an offline/online random-number simulator inspired by
-random-number games.
-
-The project contains random number rolling, rarity tiers, EP,
-badges, milestones, Mythic/Anomaly history, local saving and
-optional online account synchronization.
-
----
-
-## Features
-
-- Random numbers from 0 to 1,000,000
-- Rarity system
-- EP system
-- Large badge collection
-- Extremely rare number-specific badges
-- Mythic discoveries
-- Anomaly discoveries
-- Clickable Mythic history
-- Clickable Anomaly history
-- Badge collection
-- EP milestones
-- Recent roll history
-- Mythic visual effect
-- Mythic sound effect
-- 3-second Mythic pause
-- Local browser saving
-- Online account saving
-- Cross-device synchronization
-- Email/password authentication
-
----
-
-## Online Accounts
-
-RNG Vault uses Supabase for:
-
-- Authentication
-- Account sessions
-- Cloud saves
-- Cross-device synchronization
-
-Passwords are handled by Supabase Auth and are not stored
-inside RNG Vault's database.
-
-The website only stores the game's save data in the database.
-
----
-
-## Setup
-
-### 1. Create a Supabase project
-
-Create a Supabase project.
-
-Then open the SQL Editor and run the contents of:
-
-`supabase.sql`
-
-This creates the `game_saves` table and its security policies.
-
----
-
-### 2. Configure the website
-
-Open:
-
-`script.js`
-
-Find:
-
-```javascript
-const SUPABASE_URL =
-    "YOUR_SUPABASE_PROJECT_URL";
-
-const SUPABASE_KEY =
-    "YOUR_SUPABASE_PUBLISHABLE_KEY";# justrng
-just rng
+If you redistribute a modified version, keeping the original project attribution and AI disclosure is appreciated.
